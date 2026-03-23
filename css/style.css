@@ -1,0 +1,160 @@
+@font-face {
+  font-family: "Vagra";
+  src: url("../Font/vagra-regular.otf");
+}
+
+
+@font-face {
+  font-family: "Skeletor";
+  src: url("../Font/Version_0.1_100_skeletor.ttf");
+}
+
+
+
+@font-face {
+  font-family: "Railway";
+  src: url("../Font/Railwayalternate-LGy4.otf");
+}
+
+
+
+@font-face {
+  font-family: "Brico";
+  src: url("../Font/BricolageGrotesque-VariableFont_opsz,wdth,wght.ttf");
+}
+
+
+
+p {
+  background-color: pink;
+  margin-bottom: -20px;
+  animation-name: couleur, taille; /*Une même animation pour tous les blocs de texte*/
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+
+
+
+
+}
+
+
+
+
+
+
+@keyframes couleur {
+  from {
+    background-color: rgb(192, 98, 178);
+  }
+
+  to {
+    background-color: rgb(36, 79, 154);
+  }
+}
+
+
+
+@keyframes taille {
+  from {
+  font-size: 20px;
+  }
+
+  to {
+  font-size: 200px;
+  }
+}
+
+
+
+
+
+.titreViolet{
+    color : rgb(146, 75, 163);
+}
+
+img{
+    width : 100vw; 
+    /* height : 100vh;  */
+    
+    /* Change taille par raport a la taille de l'écran */
+}
+
+.grand{
+    font-size: 20px;
+    color : rgb(255, 255, 255);
+	font-family : "Vagra";
+
+
+}
+
+
+.moyen{
+    font-size: 20px;
+    color : rgb(53, 0, 102);
+    font-family : "Skeletor";
+
+}
+
+.petit {
+  
+
+
+  font-family: "Brico";
+  background-color: azure;
+  animation-name: couleur, taille;
+
+  animation-duration: 5s;
+  animation-fill-mode: forwards;
+  animation-iteration-count: infinite;
+  animation-play-state: running;
+}
+
+.petit:hover {
+  animation-play-state: paused;
+  background-color: rgb(78, 78, 185);
+}
+
+body {
+
+    background-color: black;
+  width: 900px;
+  display: grid;
+  grid-template-columns : repeat(12, 200px); /*nbr + taille collones */
+  gap: 10px; /*gouttières */
+  grid-auto-rows: 200px; /*hauteurs des lignes */
+}
+
+.disparition {
+    visibility: hidden;
+}
+
+.bonjour{
+	/* font-size : 100px; */
+    visibility: visible;
+    color : rgb(255, 255, 255);
+}
+
+.Bisous{
+	/* font-size : 100px; */
+    visibility: visible;
+    color : rgb(255, 255, 255);
+    }
+
+.boite {
+border: 2px solid #4CAF50;
+padding: 10px;
+background-color: #f9f9f9;
+box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+    header {
+  position: absolute;
+  width: 100vw;
+  background-color: chartreuse;
+  padding: 10px;
+}
+

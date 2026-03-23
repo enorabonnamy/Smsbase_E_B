@@ -1,0 +1,67 @@
+body {
+
+    background-color: rgb(255, 255, 255);
+  width: 900px;
+  display: grid;
+  grid-auto-rows : 20px;
+
+}
+
+
+p{
+  position : relative;
+  animation-name: 'left';
+  animation-iteration-count: infinite; /*nombre d'itération de l'animation*/
+  
+  animation-fill-mode: forwards;/*si l'animation doit se terminer elle garde sa valeur finale*/
+	animation-delay : 0s;/*faire démarer une animation un peu en retard*/
+  animation-duration: 5s;
+  width: 100vw;
+  mix-blend-mode: difference;
+}
+
+
+
+
+
+
+
+
+main{
+  position: absolute;
+}
+
+
+
+.Texte {
+
+font-size: 30px;
+color : rgb(255, 255, 255);
+
+}
+
+
+@keyframes left { 
+  0% {
+  /*état de départ*/
+   left : 0px
+  }
+
+
+50% {
+  left: -100vw;
+  }
+  50.1%{
+    left :100vw
+  }
+
+  100% {
+  /*état de fin*/
+    left :0px
+  }
+}
+
+
+
+
+

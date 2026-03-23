@@ -1,0 +1,98 @@
+@font-face {
+  font-family: "Vagra";
+  src: url("../Font/vagra-regular.otf");
+}
+
+
+@font-face {
+  font-family: "Skeletor";
+  src: url("../Font/Version_0.1_100_skeletor.ttf");
+}
+
+
+
+@font-face {
+  font-family: "Railway";
+  src: url("../Font/Railwayalternate-LGy4.otf");
+}
+
+
+
+p{
+   /* background-color : pink; */
+	 color : rgb(84, 9, 146);
+     width : 500px;
+
+
+animation-name: couleur; /*renseigner ici le nom de l'anim*/
+animation-duration: 5s; /*durée totale d'une itération de l'animation en seconde*/
+}
+
+
+@keyframes couleur {
+  from {
+   background-color: pink;
+  }
+
+  to {
+   background-color : blue;
+  }
+}
+
+
+
+.titreViolet{
+    color : rgb(146, 75, 163);
+}
+
+img{
+    width : 100vw; 
+    /* height : 100vh;  */
+    
+    /* Change taille par raport a la taille de l'écran */
+}
+
+.grand{
+    font-size: 20px;
+    color : rgb(0, 97, 29);
+	font-family : "Vagra";
+
+
+}
+
+
+.moyen{
+    font-size: 20px;
+    color : rgb(53, 0, 102);
+    font-family : "Skeletor";
+
+}
+
+.petit{
+    font-size: 20px;
+    color : rgb(97, 0, 57);
+    font-family : "Railway";
+
+}
+
+
+
+body {
+
+    background-color: black;
+  width: 900px;
+  display: grid;
+  grid-template-columns: repeat(8, 200px); /*nbr + taille collones */
+  gap: 10px; /*gouttières */
+  grid-auto-rows: 70px; /*hauteurs des lignes */
+}
+
+
+
+
+    header {
+  position: absolute;
+  width: 100vw;
+  background-color: chartreuse;
+  padding: 10px;
+}
